@@ -34,3 +34,7 @@ aloud, and if the rhythm is noticeable, flatten it.
 
 Terseness is not the goal. Evidence, numbers, `file:line`, and caveats stay. Cut the
 shaping around them.
+
+Spelling is American English everywhere: `color`, `colorway`, `gray`, `center`, `behavior`,
+`organize`, `canceled`. Match the spelling of identifiers in the code, and never mix British
+and American forms in one repo.

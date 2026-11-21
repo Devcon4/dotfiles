@@ -42,6 +42,14 @@ Each row is a rhythm to cut on sight.
 - Delete the clause and reread. If no fact is lost, it was cadence.
 - Read the paragraph aloud. If it has a rhythm worth noticing, flatten it.
 
+## Spelling
+
+Write American English everywhere a human reads: chat, docs, comments, UI labels, commit
+messages. `color` not `colour`, `colorway` not `colourway`, `gray` not `grey`, `center` not
+`centre`, `behavior` not `behaviour`, `organize` not `organise`, `canceled` not `cancelled`.
+Identifiers already use these forms, so prose that matches them reads as one voice. A repo
+that has drifted into mixed spelling gets fixed to American when a file is touched.
+
 ## What this is not
 
 Not an instruction to be terse at the cost of completeness. Evidence, numbers, `file:line`
