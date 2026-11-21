@@ -153,10 +153,11 @@ at most five words.
 Commits are grouped logically and atomically; a PR often has several, because commit
 boundaries are what make a large diff reviewable. When squashing at merge, replace GitHub's
 default body. It concatenates commit subjects into `* <subject>` bullets and that becomes
-the permanent record. Subject: imperative, sentence case, no
-trailing period, no type prefix, <=65 characters. Body: third person, prior state stated as
-fact, evidence inline. No Conventional Commits unless the repo's tooling parses a type
-prefix, and its `AGENTS.md` says so.
+the permanent record. Subject: imperative, sentence case, no trailing period, no type
+prefix, <=65 characters. A suggested commit is the subject line alone; write a body only
+when the dev asks for one. A body is third person, states the prior state as fact and
+carries its evidence inline. No Conventional Commits unless the repo's tooling parses a
+type prefix, and its `AGENTS.md` says so.
 
 A repo whose versioning reads a commit trailer (GitVersion's `+semver: major|minor`)
 documents the trailer in its `AGENTS.md`. Nothing else in a commit is parsed.

@@ -18,6 +18,8 @@ internal nickname carries its load-bearing fact in the same sentence.
 
 Shorter is better, with no fixed limit. Cut exposition, never evidence.
 
+A suggested commit is a subject line only; a body comes only when the dev asks for one.
+
 Bodies go in a file, so `gh pr create --body-file` rather than an inline `--body` or a
 heredoc.
 
