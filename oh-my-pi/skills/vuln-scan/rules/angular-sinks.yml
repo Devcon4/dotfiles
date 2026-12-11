@@ -1,0 +1,41 @@
+# Angular-specific HTML sinks. The registry packs match TypeScript expressions and
+# raw DOM APIs, and eslint-plugin-no-unsanitized matches element.innerHTML — none of
+# them parse Angular templates, so a `[innerHTML]` binding is invisible to all of
+# them. These rules cover that blind spot.
+rules:
+  - id: angular-bypass-security-trust
+    languages: [typescript, javascript]
+    severity: ERROR
+    message: >-
+      DomSanitizer.bypassSecurityTrust* switches OFF Angular's XSS sanitisation for
+      this value. It is only safe on values that cannot carry attacker-controlled
+      content. Prefer letting Angular sanitise, or sanitise explicitly first.
+    metadata:
+      cwe: "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      category: security
+      confidence: HIGH
+    patterns:
+      - pattern-either:
+          - pattern: $S.bypassSecurityTrustHtml(...)
+          - pattern: $S.bypassSecurityTrustScript(...)
+          - pattern: $S.bypassSecurityTrustStyle(...)
+          - pattern: $S.bypassSecurityTrustUrl(...)
+          - pattern: $S.bypassSecurityTrustResourceUrl(...)
+
+  - id: angular-innerhtml-binding
+    languages: [generic]
+    severity: WARNING
+    paths:
+      include:
+        - "*.html"
+      exclude:
+        - "*.spec.ts"
+    message: >-
+      [innerHTML] renders its value as HTML. Angular sanitises the binding, so this
+      is not automatically XSS, but it is still an HTML sink: confirm the value is
+      not attacker-controlled and that no bypassSecurityTrustHtml feeds it.
+    metadata:
+      cwe: "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      category: security
+      confidence: MEDIUM
+    pattern-regex: '\[innerHTML\]\s*=\s*"'

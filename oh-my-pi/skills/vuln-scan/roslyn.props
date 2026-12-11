@@ -1,0 +1,33 @@
+<!--
+  Injected via -p:CustomBeforeMicrosoftCommonProps so a scan never edits the repo.
+
+  Two jobs:
+   1. turn on ONLY the Roslyn security rules (CA2100, CA3xxx taint, CA5xxx crypto)
+      and nothing else, so the output is not buried in style and naming warnings;
+   2. redirect obj/ and bin/ per project into the scan's own directory, so scanning
+      does not invalidate the developer's incremental build state.
+
+  VulnScanBuildRoot is supplied by scan.sh and must end in a directory separator.
+-->
+<Project>
+	<PropertyGroup Condition="'$(VulnScanBuildRoot)' != ''">
+		<BaseIntermediateOutputPath>$(VulnScanBuildRoot)obj\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+		<BaseOutputPath>$(VulnScanBuildRoot)bin\$(MSBuildProjectName)\</BaseOutputPath>
+		<!--
+		  Redirecting obj/ stops it being auto-excluded from the default Compile glob,
+		  so the repo's own obj/**/*.AssemblyAttributes.cs would be compiled alongside
+		  the redirected copy: "Duplicate TargetFrameworkAttribute". Exclude both by name.
+		-->
+		<DefaultItemExcludes>$(DefaultItemExcludes);obj\**;bin\**</DefaultItemExcludes>
+	</PropertyGroup>
+	<PropertyGroup>
+		<EnableNETAnalyzers>true</EnableNETAnalyzers>
+		<RunAnalyzersDuringBuild>true</RunAnalyzersDuringBuild>
+		<AnalysisMode>None</AnalysisMode>
+		<AnalysisModeSecurity>All</AnalysisModeSecurity>
+		<!-- A scan must report, never fail a build the developer did not ask for. -->
+		<TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+		<WarningsAsErrors></WarningsAsErrors>
+		<NoWarn>$(NoWarn);CS0618;CS8632</NoWarn>
+	</PropertyGroup>
+</Project>

@@ -161,6 +161,15 @@ function listeningPorts(rootPid: number): number[] {
 	}
 }
 
+// Newer brokers write the launch spec to spec.json beside meta.json instead of embedding it.
+function readSpecFile(dir: string): NonNullable<DaemonMeta["spec"]> {
+	try {
+		return JSON.parse(readFileSync(join(dir, "spec.json"), "utf8")) as NonNullable<DaemonMeta["spec"]>;
+	} catch {
+		return {};
+	}
+}
+
 function readLaunchItem(dir: string, fallbackName: string, proj: string): LaunchItem | null {
 	let meta: DaemonMeta;
 	try {
@@ -169,7 +178,7 @@ function readLaunchItem(dir: string, fallbackName: string, proj: string): Launch
 		return null;
 	}
 	const d = meta.daemon ?? {};
-	const spec = meta.spec ?? {};
+	const spec = meta.spec ?? readSpecFile(dir);
 	const cwd = spec.cwd;
 	let state = d.state ?? "unknown";
 	let alive = false;
