@@ -38,3 +38,6 @@ shaping around them.
 Spelling is American English everywhere: `color`, `colorway`, `gray`, `center`, `behavior`,
 `organize`, `canceled`. Match the spelling of identifiers in the code, and never mix British
 and American forms in one repo.
+
+Replies to a reviewer may speak in first person and frame calls softly as opinion
+(`I think`, `I don't think`, `I'd rather`). That is a stance, not a beat.

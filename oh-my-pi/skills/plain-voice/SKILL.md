@@ -61,6 +61,10 @@ document is read. The beats above are ornament inside prose, which is different.
 Not a ban on short sentences. A short sentence carrying a fact is fine. A short sentence
 carrying a beat is not.
 
+Not a ban on opinion. In a reply to a person, such as a review comment, `I think`,
+`I don't think` and `I'd rather` frame a call as the writer's view so it lands softly. That
+is a stance, not a beat; use it once per sentence, not stacked (`I think it might perhaps`).
+
 ## Checking your own draft
 
 There is no linter. Apply the two tests above to the draft before it ships. A regex can

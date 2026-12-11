@@ -6,13 +6,14 @@ argument-hint: "What is being written, e.g. 'PR body for the redirect watch fix'
 
 # GitHub-facing writing
 
-Three documents, three readers. Write each for its own reader; never paste one into another.
+Four documents, four readers. Write each for its own reader; never paste one into another.
 
 | Document | Reader | Purpose |
 | --- | --- | --- |
 | Commit | an engineer in `git log` years from now, no browser | inform. The only copy guaranteed to survive |
 | PR body | a reviewer this week, two minutes | get approved, or surface the defect |
 | Issue | a maintainer triaging, no diff yet | get scheduled |
+| Review reply | the reviewer who left the comment, in its thread | settle the point without starting an argument |
 
 The reader has **not** read the conversation that produced the work. Assume nothing from it.
 
@@ -77,7 +78,8 @@ config or dependency manifests → chore.
 ## 3. Voice rules
 
 1. No first person. Zero matches for `\bI\b|\bwe\b|\bmy\b|\bour\b` in the prose (code
-   blocks and quoted output excluded), allowing `I/O`.
+   blocks and quoted output excluded), allowing `I/O`. Review replies are the exception;
+   see section 6.
 2. No residue or theatre. Zero matches for: `as discussed`, `the dev calls this`, `I found`,
    `turns out`, `bit me in`, `we decided`, `very`, `really`, `just`, `simply`, `basically`,
    `actually`, `clearly`, `deliberately`. No rhetorical questions. No bolded prose. Bold is
@@ -143,11 +145,11 @@ A PR needs no issue by default.
 
 ## 5. Branches and commits
 
-Branch: `<type>/(<issue>-)?<slug>`, type in `{feat, fix, chore, ci, docs}`, slug kebab-case,
-at most five words.
+Branch: `devync/<slug>`, slug kebab-case, at most five words. The `devync/` prefix marks the
+dev's own branches on the shared remote; it replaces any `feat/`/`fix/` type prefix.
 
 ```
-^(feat|fix|chore|ci|docs)/(\d+-)?[a-z0-9.]+(-[a-z0-9.]+){0,4}$
+^devync/[a-z0-9.]+(-[a-z0-9.]+){0,4}$
 ```
 
 Commits are grouped logically and atomically; a PR often has several, because commit
@@ -163,6 +165,28 @@ A repo whose versioning reads a commit trailer (GitVersion's `+semver: major|min
 documents the trailer in its `AGENTS.md`. Nothing else in a commit is parsed.
 
 The PR title is the commit subject; squash-merge appends `(#N)` verbatim.
+
+## 6. Review replies
+
+A reply to a review comment speaks for the dev, in the dev's voice. It is the one GitHub
+text written in first person.
+
+- One sentence, two at most. Say what changed, or why it stays.
+- Frame the call as the dev's opinion, softly: `I think`, `I don't think`, `I'd rather`,
+  `I went with`. Reasoning stated as fact reads as confrontational in a thread.
+- When the reviewer was right, open with a short acknowledgment: `Good catch,`,
+  `Makes sense,`, `Agreed,`.
+- No evidence dumps: test names, `file:line`, measurements and source citations stay out
+  unless the reviewer asked for them. The diff carries the proof.
+- No summary comment that restates the inline replies.
+- Voice rule 1 and the `I found` / `we decided` bans in rule 2 do not apply. The other
+  rules and `skill://plain-voice` do.
+
+| Instead of | Write |
+| --- | --- |
+| `Order is D-17. No consumer depends on scripts running first; licensing's seeders touch none of its 23 script objects.` | `I don't think that will be an issue, apps shouldn't depend on views, functions or other SQL objects when seeding data.` |
+| `Rejected. Strix environments run as Production, so the guard would need an opt-out everywhere.` | `I'd rather not add an environment check, since our strix dev environments run as Production and I think SeedTestData being off by default is enough of a guard.` |
+| `Fixed. IgnoreQueryFilters() is applied to both queries; covered by AddMissing_CountsRowsHiddenByAQueryFilterAsStored.` | `Good catch, I added IgnoreQueryFilters() to both queries so soft-deleted rows count as stored and stay deleted.` |
 
 ## Worked example
 
