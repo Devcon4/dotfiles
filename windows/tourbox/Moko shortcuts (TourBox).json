@@ -1,0 +1,1364 @@
+{
+ "app": "mokobrush",
+ "version": 1,
+ "bindings": [
+  {
+   "command": "blend.normal",
+   "key": "n",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.darken",
+   "key": "k",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.multiply",
+   "key": "m",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.color-burn",
+   "key": "b",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.linear-burn",
+   "key": "a",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.lighten",
+   "key": "g",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.screen",
+   "key": "s",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.color-dodge",
+   "key": "d",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.linear-dodge",
+   "key": "w",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.overlay",
+   "key": "o",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.soft-light",
+   "key": "f",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.hard-light",
+   "key": "h",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.vivid-light",
+   "key": "v",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.linear-light",
+   "key": "j",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.pin-light",
+   "key": "z",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.hard-mix",
+   "key": "l",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.difference",
+   "key": "e",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.exclusion",
+   "key": "x",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.hue",
+   "key": "u",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.saturation",
+   "key": "t",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.color",
+   "key": "c",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.luminosity",
+   "key": "y",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.clear",
+   "key": "r",
+   "ctrl": false,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "blend.next",
+   "key": "+",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "blend.previous",
+   "key": "_",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "brush.opacity10",
+   "key": "1",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.opacity20",
+   "key": "2",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.opacity30",
+   "key": "3",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.opacity40",
+   "key": "4",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.opacity50",
+   "key": "5",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.opacity60",
+   "key": "6",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.opacity70",
+   "key": "7",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.opacity80",
+   "key": "8",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.opacity90",
+   "key": "9",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.opacity100",
+   "key": "0",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.flow10",
+   "key": "1",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "brush.flow20",
+   "key": "2",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "brush.flow30",
+   "key": "3",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "brush.flow40",
+   "key": "4",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "brush.flow50",
+   "key": "5",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "brush.flow60",
+   "key": "6",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "brush.flow70",
+   "key": "7",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "brush.flow80",
+   "key": "8",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "brush.flow90",
+   "key": "9",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "brush.flow100",
+   "key": "0",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "brush.previous",
+   "key": ",",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.next",
+   "key": ".",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "view.selectionEdges",
+   "key": "h",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "workspace.documentTabs",
+   "key": "t",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "file.printLayout",
+   "key": "p",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "color.valueDecrease",
+   "key": "k",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "color.valueIncrease",
+   "key": "k",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "selection.loadChannel.rgb",
+   "key": "2",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "selection.loadChannel.red",
+   "key": "3",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "selection.loadChannel.green",
+   "key": "4",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "selection.loadChannel.blue",
+   "key": "5",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraRecall1",
+   "key": "1",
+   "ctrl": false,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraSave1",
+   "key": "1",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraRecall2",
+   "key": "2",
+   "ctrl": false,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraRecall3",
+   "key": "3",
+   "ctrl": false,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraRecall4",
+   "key": "4",
+   "ctrl": false,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraRecall5",
+   "key": "5",
+   "ctrl": false,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraRecall6",
+   "key": "6",
+   "ctrl": false,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraSave6",
+   "key": "6",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraRecall7",
+   "key": "7",
+   "ctrl": false,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraSave7",
+   "key": "7",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraRecall8",
+   "key": "8",
+   "ctrl": false,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraSave8",
+   "key": "8",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraRecall9",
+   "key": "9",
+   "ctrl": false,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.cameraSave9",
+   "key": "9",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "workspace.canvasControls",
+   "key": "o",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "view.proofColors",
+   "key": "y",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.wrapAround",
+   "key": "w",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "tool.text",
+   "key": "t",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.vector",
+   "key": "p",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.vectorShape",
+   "key": "u",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.cycleShape",
+   "key": "u",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "tool.vectorPath",
+   "key": "a",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.vectorDirect",
+   "key": "a",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "tool.enclose",
+   "key": "g",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "workspace.screenMode",
+   "key": "f",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "workspace.focusMode",
+   "key": "f",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "layer.copySelection",
+   "key": "j",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "layer.cutSelection",
+   "key": "j",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "layer.merge",
+   "key": "e",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "layer.mergeVisible",
+   "key": "e",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "layer.toggleVisible",
+   "key": ",",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "preferences.general",
+   "key": "k",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "filter.repeat",
+   "key": "f",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "filter.reopen",
+   "key": "f",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "image.adjust.levels",
+   "key": "l",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "image.adjust.curves",
+   "key": "m",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "image.adjust.hue-saturation",
+   "key": "u",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "image.adjust.color-balance",
+   "key": "b",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "image.adjust.invert",
+   "key": "i",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "image.desaturate",
+   "key": "u",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "edit.transform",
+   "key": "t",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "selection.transform",
+   "key": "t",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "image.imageSize",
+   "key": "i",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "edit.copy",
+   "key": "c",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "edit.copyMerged",
+   "key": "c",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "edit.cut",
+   "key": "x",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "edit.paste",
+   "key": "v",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.polygon",
+   "key": "l",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "selection.quickMask",
+   "key": "q",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.clone",
+   "key": "s",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.heal",
+   "key": "j",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "view.panHold",
+   "key": " ",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "view.rotateHold",
+   "key": "r",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "view.zoomHold",
+   "key": " ",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "view.zoomHold",
+   "key": " ",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.flipHorizontal",
+   "key": "f",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "preferences.shortcuts",
+   "key": "k",
+   "ctrl": true,
+   "shift": true,
+   "alt": true
+  },
+  {
+   "command": "help.find",
+   "key": "f3",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.mixer",
+   "key": "b",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "tool.brush",
+   "key": "b",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.blurSharpenSmudge",
+   "key": "n",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.dodgeBurnSponge",
+   "key": "o",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.eraser",
+   "key": "e",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.marquee",
+   "key": "m",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.ellipse",
+   "key": "m",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "tool.lasso",
+   "key": "l",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.move",
+   "key": "v",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.bucket",
+   "key": "g",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.hand",
+   "key": "h",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.zoom",
+   "key": "z",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.eyedropper",
+   "key": "i",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "workspace.panels",
+   "key": "tab",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "workspace.side",
+   "key": "tab",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "fill.foreground",
+   "key": "backspace",
+   "ctrl": false,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "fill.background",
+   "key": "backspace",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "fill.clear",
+   "key": "delete",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "fill.clear",
+   "key": "backspace",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "move.left",
+   "key": "arrowleft",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "move.left10",
+   "key": "arrowleft",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "move.contentleft",
+   "key": "arrowleft",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "move.contentleft10",
+   "key": "arrowleft",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "move.right",
+   "key": "arrowright",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "move.right10",
+   "key": "arrowright",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "move.contentright",
+   "key": "arrowright",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "move.contentright10",
+   "key": "arrowright",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "move.up",
+   "key": "arrowup",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "move.up10",
+   "key": "arrowup",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "move.contentup",
+   "key": "arrowup",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "move.contentup10",
+   "key": "arrowup",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "move.down",
+   "key": "arrowdown",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "move.down10",
+   "key": "arrowdown",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "move.contentdown",
+   "key": "arrowdown",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "move.contentdown10",
+   "key": "arrowdown",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "selection.all",
+   "key": "a",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "selection.none",
+   "key": "d",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "selection.feather",
+   "key": "f6",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "selection.invert",
+   "key": "i",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "color.swap",
+   "key": "x",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "color.defaults",
+   "key": "d",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.smaller",
+   "key": "[",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.larger",
+   "key": "]",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "layer.selectBelow",
+   "key": "[",
+   "ctrl": false,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "layer.selectAbove",
+   "key": "]",
+   "ctrl": false,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "brush.hardnessDecrease",
+   "key": "{",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "brush.hardnessIncrease",
+   "key": "}",
+   "ctrl": false,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "tool.wand",
+   "key": "w",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "tool.crop",
+   "key": "c",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "crop.apply",
+   "key": "enter",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "image.canvasSize",
+   "key": "c",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "edit.undo",
+   "key": "z",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "edit.redo",
+   "key": "z",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "edit.redo",
+   "key": "y",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "file.close",
+   "key": "w",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "file.exit",
+   "key": "q",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "file.next",
+   "key": "tab",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "file.previous",
+   "key": "tab",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "layer.group",
+   "key": "g",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "layer.ungroup",
+   "key": "g",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "layer.rename",
+   "key": "f2",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "file.new",
+   "key": "n",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "file.open",
+   "key": "o",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "file.save",
+   "key": "s",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "file.saveAs",
+   "key": "s",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "view.fit",
+   "key": "0",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "view.100",
+   "key": "1",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "view.zoomIn",
+   "key": "=",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "view.zoomIn",
+   "key": "+",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "view.zoomIn",
+   "key": "+",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "view.zoomOut",
+   "key": "-",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "layer.new",
+   "key": "n",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "layer.clip",
+   "key": "g",
+   "ctrl": true,
+   "shift": false,
+   "alt": true
+  },
+  {
+   "command": "view.resetRotation",
+   "key": "escape",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.opacityDecrease",
+   "key": "[",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "brush.opacityIncrease",
+   "key": "]",
+   "ctrl": true,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "edit.liquify",
+   "key": "x",
+   "ctrl": true,
+   "shift": true,
+   "alt": false
+  },
+  {
+   "command": "view.rotateLeft",
+   "key": "-",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "view.rotateRight",
+   "key": "=",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  },
+  {
+   "command": "color.pickerPopup",
+   "key": "`",
+   "ctrl": false,
+   "shift": false,
+   "alt": false
+  }
+ ]
+}
